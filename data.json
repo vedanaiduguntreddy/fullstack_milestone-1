@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Tech Innovation Summit 2026",
+      "description": "A gathering of leading minds in AI, Robotics, and Cloud Computing.",
+      "date": "2026-05-15",
+      "department": "CSE",
+      "type": "Workshop",
+      "location": "Auditorium A",
+      "capacity": 100
+    },
+    {
+      "id": "2",
+      "title": "Sustainable Business Seminar",
+      "description": "Learn how to build eco-friendly and profitable startups.",
+      "date": "2026-06-10",
+      "department": "MBA",
+      "type": "Seminar",
+      "location": "Hall B",
+      "capacity": 50
+    }
+  ],
+  "registrations": []
+}
